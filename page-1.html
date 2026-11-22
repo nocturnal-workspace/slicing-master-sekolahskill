@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pusat Belajar Skill</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons / Heroicons SVGs inline -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-slate-900 antialiased">
+
+  <!-- ================= 1. NAVBAR ================= -->
+  <header class="sticky top-0 z-50 bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <!-- Logo & Search -->
+      <div class="flex items-center gap-6">
+        <a href="#" class="flex items-center gap-2 text-xl font-bold text-[#2666CF]">
+          <span class="bg-[#2666CF] text-white px-3 py-1.5 rounded-lg text-lg font-bold">PBS</span>
+          <span class="hidden sm:inline-block text-slate-800">PusatBelajarSkill</span>
+        </a>
+
+        <!-- Searchbar -->
+        <div class="relative hidden md:block w-64 lg:w-80">
+          <input type="text" placeholder="Cari disini..."
+            class="w-full pl-10 pr-4 py-2 border border-slate-300 rounded-full text-sm focus:outline-none focus:border-[#2666CF]">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Menu Navigation -->
+      <nav class="hidden lg:flex items-center gap-8 font-medium text-slate-700 text-sm">
+        <a href="#kelas" class="hover:text-[#2666CF] transition-colors">Kelas</a>
+        <a href="#mitra" class="hover:text-[#2666CF] transition-colors">Mitra</a>
+        <a href="#loker" class="hover:text-[#2666CF] transition-colors">Loker</a>
+        <a href="#artikel" class="hover:text-[#2666CF] transition-colors">Artikel</a>
+      </nav>
+
+      <!-- Auth Action Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="#login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:text-[#2666CF]">Login</a>
+        <a href="#register" class="px-5 py-2.5 text-sm font-medium text-white bg-[#2666CF] hover:bg-blue-700 rounded-xl transition-all shadow-sm">Register</a>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ================= 2. HERO SECTION ================= -->
+  <section class="bg-[#EDF0F4] py-12 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+
+      <div class="space-y-6">
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight text-slate-900">
+          Berbagai Kelas<br>untuk Bantu<br><span class="text-[#2666CF]">Upgrade Skillmu</span>
+        </h1>
+        <p class="text-slate-600 text-base sm:text-lg max-w-lg">
+          Belajar kemampuan baru atau meningkatkan kemampuan yang sudah ada, bersama pemateri yang berpengalaman di bidangnya.
+        </p>
+        <div>
+          <a href="#mulai" class="inline-block px-8 py-3.5 border-2 border-[#2666CF] text-[#2666CF] font-medium rounded-2xl hover:bg-[#2666CF] hover:text-white transition-all">
+            Mulai
+          </a>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <!-- Banner Placeholder / Image -->
+        <div class="w-full max-w-lg h-72 sm:h-96 bg-slate-300 rounded-2xl shadow-inner flex items-center justify-center text-slate-500 font-medium">
+          [ Hero Banner / Illustration ]
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= 3. FEATURES SECTION ================= -->
+  <section class="bg-[#EAE8E8] py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl font-semibold text-slate-900 tracking-wider inline-block relative mb-12">
+        FEATURES
+        <span class="block w-full h-1.5 bg-slate-900 rounded-full mt-2"></span>
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm text-center space-y-3">
+          <div class="w-14 h-14 mx-auto bg-blue-50 text-[#2666CF] rounded-full flex items-center justify-center">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">Kelas</h3>
+          <p class="text-slate-500 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas tincidunt varius lacinia.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm text-center space-y-3">
+          <div class="w-14 h-14 mx-auto bg-blue-50 text-[#2666CF] rounded-full flex items-center justify-center">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">In Train House</h3>
+          <p class="text-slate-500 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas tincidunt varius lacinia.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm text-center space-y-3">
+          <div class="w-14 h-14 mx-auto bg-blue-50 text-[#2666CF] rounded-full flex items-center justify-center">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">Zoom</h3>
+          <p class="text-slate-500 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas tincidunt varius lacinia.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm text-center space-y-3">
+          <div class="w-14 h-14 mx-auto bg-blue-50 text-[#2666CF] rounded-full flex items-center justify-center">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">Event</h3>
+          <p class="text-slate-500 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas tincidunt varius lacinia.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= 4. EVENT BULAN INI ================= -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-10 space-y-2">
+        <h2 class="text-3xl font-bold text-slate-900">EVENT BULAN INI</h2>
+        <p class="text-slate-600 font-medium text-lg">Ikuti Event-Event Menarik Yang Bisa Menambah Skill Kamu</p>
+      </div>
+
+      <!-- Featured Event Card -->
+      <div class="bg-white rounded-3xl p-6 lg:p-10 shadow-md grid lg:grid-cols-12 gap-8 items-center">
+        <!-- Event Image / Thumbnail -->
+        <div class="lg:col-span-5 h-64 lg:h-96 bg-slate-300 rounded-2xl flex items-center justify-center text-slate-500 font-medium">
+          [ Event Thumbnail ]
+        </div>
+
+        <!-- Event Details -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="space-y-2">
+            <span class="text-xs font-semibold text-[#2666CF] tracking-wider uppercase">SALES & MARKETING</span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 leading-snug">
+              Build A High Performance Marketing & Sales Team
+            </h3>
+            <span class="inline-block bg-[#2666CF] text-white text-xs font-semibold px-3 py-1 rounded-md">Bootcamp</span>
+          </div>
+
+          <!-- Speaker Info -->
+          <div class="border-t border-b border-slate-100 py-3">
+            <h4 class="font-semibold text-slate-800 text-base">Jumadi Subur, S.E., M.M., CPHR</h4>
+            <p class="text-slate-500 text-sm font-light">Marketing Manager Indosat Ooredoo</p>
+          </div>
+
+          <!-- Schedule & Location -->
+          <div class="space-y-2 text-sm text-slate-700 font-medium">
+            <div class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-[#2666CF]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span>23-24 November 2022 &nbsp;|&nbsp; 09.00 - 17.00</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-[#2666CF]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>Burza Hotel Yogyakarta</span>
+            </div>
+          </div>
+
+          <div>
+            <a href="#detail-event" class="inline-block px-7 py-2.5 border-2 border-[#2666CF] text-[#2666CF] font-semibold rounded-xl hover:bg-[#2666CF] hover:text-white transition-all">
+              Detail
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= 5. KELAS TERLARIS ================= -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+      <h2 class="text-3xl font-semibold text-slate-900 tracking-wider inline-block relative mb-12">
+        KELAS TERLARIS
+        <span class="block w-full h-1.5 bg-slate-900 rounded-full mt-2"></span>
+      </h2>
+
+      <!-- Course Cards Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-left mb-12">
+
+        <!-- Card 1 -->
+        <div class="border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow bg-white flex flex-col justify-between">
+          <div>
+            <div class="h-40 bg-slate-200 w-full flex items-center justify-center text-slate-400 font-medium">Image</div>
+            <div class="p-4 space-y-2">
+              <span class="text-xs font-light text-[#2666CF]">Bahasa Arab</span>
+              <h3 class="font-semibold text-slate-900 text-sm leading-snug line-clamp-2">
+                Kelas Nahwu Dasar Level 1 (Kitab Muyassar fii Ilmin Nahwi Ibnu Azka Press Jilid 1)
+              </h3>
+              <p class="text-slate-500 text-xs">Ustadz Agus Waluyo</p>
+              <div class="flex items-center gap-1 text-amber-400 text-xs">
+                ★★★★★ <span class="text-slate-400 ml-1">(2)</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 pt-0">
+            <span class="text-lg font-bold text-slate-900">Rp55.000</span>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow bg-white flex flex-col justify-between">
+          <div>
+            <div class="h-40 bg-slate-200 w-full flex items-center justify-center text-slate-400 font-medium">Image</div>
+            <div class="p-4 space-y-2">
+              <span class="text-xs font-light text-[#2666CF]">Bahasa Arab</span>
+              <h3 class="font-semibold text-slate-900 text-sm leading-snug line-clamp-2">
+                Kelas Nahwu Dasar Level 1 (Kitab Muyassar fii Ilmin Nahwi Ibnu Azka Press Jilid 1)
+              </h3>
+              <p class="text-slate-500 text-xs">Ustadz Agus Waluyo</p>
+              <div class="flex items-center gap-1 text-amber-400 text-xs">
+                ★★★★★ <span class="text-slate-400 ml-1">(2)</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 pt-0">
+            <span class="text-lg font-bold text-slate-900">Rp55.000</span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow bg-white flex flex-col justify-between">
+          <div>
+            <div class="h-40 bg-slate-200 w-full flex items-center justify-center text-slate-400 font-medium">Image</div>
+            <div class="p-4 space-y-2">
+              <span class="text-xs font-light text-[#2666CF]">HRD</span>
+              <h3 class="font-semibold text-slate-900 text-sm leading-snug line-clamp-2">
+                Kelas Human Resource Development
+              </h3>
+              <p class="text-slate-500 text-xs">Muhammad Arifin Masruri</p>
+              <div class="flex items-center gap-1 text-amber-400 text-xs">
+                ★★★★★ <span class="text-slate-400 ml-1">(2)</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 pt-0">
+            <span class="text-lg font-bold text-slate-900">Rp55.000</span>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow bg-white flex flex-col justify-between">
+          <div>
+            <div class="h-40 bg-slate-200 w-full flex items-center justify-center text-slate-400 font-medium">Image</div>
+            <div class="p-4 space-y-2">
+              <span class="text-xs font-light text-[#2666CF]">HRD</span>
+              <h3 class="font-semibold text-slate-900 text-sm leading-snug line-clamp-2">
+                Kelas Human Resource Development
+              </h3>
+              <p class="text-slate-500 text-xs">Muhammad Arifin Masruri</p>
+              <div class="flex items-center gap-1 text-amber-400 text-xs">
+                ★★★★★ <span class="text-slate-400 ml-1">(2)</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 pt-0">
+            <span class="text-lg font-bold text-slate-900">Rp55.000</span>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#semua-kelas" class="inline-block px-8 py-3 border-2 border-[#2666CF] text-[#2666CF] font-semibold rounded-2xl hover:bg-[#2666CF] hover:text-white transition-all">
+        Lihat Semua Kelas
+      </a>
+
+    </div>
+  </section>
+
+
+  <!-- ================= 6. KATEGORI KELAS ================= -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Left Intro -->
+      <div class="lg:col-span-4 space-y-4">
+        <h2 class="text-3xl font-bold text-slate-900">Kategori kelas</h2>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Belajar kemampuan baru atau meningkatkan kemampuan yang sudah ada, bersama pemateri yang berpengalaman di bidangnya.
+        </p>
+      </div>
+
+      <!-- Right Categories Grid -->
+      <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+        <!-- Category Item -->
+        <div class="bg-white p-4 rounded-xl shadow-sm flex items-center gap-4 hover:shadow-md transition-shadow">
+          <div class="w-20 h-16 bg-slate-200 rounded-lg flex-shrink-0"></div>
+          <div>
+            <h3 class="font-semibold text-slate-900 text-base">Al-Quran</h3>
+            <p class="text-slate-500 text-xs">1 Kelas</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow-sm flex items-center gap-4 hover:shadow-md transition-shadow">
+          <div class="w-20 h-16 bg-slate-200 rounded-lg flex-shrink-0"></div>
+          <div>
+            <h3 class="font-semibold text-slate-900 text-base">Bahasa Arab</h3>
+            <p class="text-slate-500 text-xs">1 Kelas</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow-sm flex items-center gap-4 hover:shadow-md transition-shadow">
+          <div class="w-20 h-16 bg-slate-200 rounded-lg flex-shrink-0"></div>
+          <div>
+            <h3 class="font-semibold text-slate-900 text-base">Bisnis UMKM</h3>
+            <p class="text-slate-500 text-xs">1 Kelas</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow-sm flex items-center gap-4 hover:shadow-md transition-shadow">
+          <div class="w-20 h-16 bg-slate-200 rounded-lg flex-shrink-0"></div>
+          <div>
+            <h3 class="font-semibold text-slate-900 text-base">Desain & IT</h3>
+            <p class="text-slate-500 text-xs">1 Kelas</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow-sm flex items-center gap-4 hover:shadow-md transition-shadow">
+          <div class="w-20 h-16 bg-slate-200 rounded-lg flex-shrink-0"></div>
+          <div>
+            <h3 class="font-semibold text-slate-900 text-base">HRD</h3>
+            <p class="text-slate-500 text-xs">1 Kelas</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow-sm flex items-center gap-4 hover:shadow-md transition-shadow">
+          <div class="w-20 h-16 bg-slate-200 rounded-lg flex-shrink-0"></div>
+          <div>
+            <h3 class="font-semibold text-slate-900 text-base">Manajemen</h3>
+            <p class="text-slate-500 text-xs">1 Kelas</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow-sm flex items-center gap-4 hover:shadow-md transition-shadow">
+          <div class="w-20 h-16 bg-slate-200 rounded-lg flex-shrink-0"></div>
+          <div>
+            <h3 class="font-semibold text-slate-900 text-base">Parenting</h3>
+            <p class="text-slate-500 text-xs">1 Kelas</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow-sm flex items-center gap-4 hover:shadow-md transition-shadow">
+          <div class="w-20 h-16 bg-slate-200 rounded-lg flex-shrink-0"></div>
+          <div>
+            <h3 class="font-semibold text-slate-900 text-base">Digital Marketing</h3>
+            <p class="text-slate-500 text-xs">1 Kelas</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= 7. KENAPA HARUS BELAJAR ================= -->
+  <section class="bg-[#EDF0F4] py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+
+      <!-- Illustration -->
+      <div class="lg:col-span-5 h-80 lg:h-[420px] bg-slate-300 rounded-2xl flex items-center justify-center text-slate-500 font-medium">
+        [ Why Us Illustration ]
+      </div>
+
+      <!-- Content Grid -->
+      <div class="lg:col-span-7 space-y-8">
+        <h2 class="text-3xl font-bold text-slate-900 leading-tight">
+          Kenapa Harus Belajar di Pusat Belajar Skill?
+        </h2>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+
+          <div class="flex gap-4">
+            <div class="w-10 h-10 bg-[#2666CF] text-white rounded-lg flex items-center justify-center flex-shrink-0">
+              ✓
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900 text-base">Pemateri Berpengalaman</h3>
+              <p class="text-slate-500 text-xs mt-1">Disampaikan oleh pemateri yang berpengalaman di bidangnya.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="w-10 h-10 bg-[#2666CF] text-white rounded-lg flex items-center justify-center flex-shrink-0">
+              ✓
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900 text-base">Biaya Kelas Murah</h3>
+              <p class="text-slate-500 text-xs mt-1">Biaya untuk mengikuti kelas termasuk kategori murah.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="w-10 h-10 bg-[#2666CF] text-white rounded-lg flex items-center justify-center flex-shrink-0">
+              ✓
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900 text-base">Dapat Sertifikat Kelas</h3>
+              <p class="text-slate-500 text-xs mt-1">Dapat sertifikat setelah mengikut kelas sampai selesai.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="w-10 h-10 bg-[#2666CF] text-white rounded-lg flex items-center justify-center flex-shrink-0">
+              ✓
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900 text-base">Grup Tanya Jawab</h3>
+              <p class="text-slate-500 text-xs mt-1">Disediakan group tanya jawab dengan pemateri.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= 8. FOOTER ================= -->
+  <footer class="bg-[#1C1D1F] text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+
+        <!-- Brand Info -->
+        <div class="lg:col-span-2 space-y-4">
+          <span class="bg-[#2666CF] text-white px-3 py-1.5 rounded-lg text-lg font-bold inline-block">PBS</span>
+          <p class="text-slate-400 text-sm max-w-sm leading-relaxed">
+            Wirokerten, Kec. Banguntapan, Kab. Bantul, Daerah Istimewa Yogyakarta (55184)
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="#" class="w-10 h-10 bg-[#2666CF] rounded-full flex items-center justify-center text-white hover:opacity-90">✉</a>
+            <a href="#" class="w-10 h-10 bg-[#2666CF] rounded-full flex items-center justify-center text-white hover:opacity-90">💬</a>
+            <a href="#" class="w-10 h-10 bg-[#2666CF] rounded-full flex items-center justify-center text-white hover:opacity-90">📷</a>
+          </div>
+        </div>
+
+        <!-- Links Col 1 -->
+        <div class="space-y-3 text-sm">
+          <h4 class="font-medium text-slate-200">Sekolahskill</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li><a href="#" class="hover:text-white">Guru Sekolahskill</a></li>
+            <li><a href="#" class="hover:text-white">Get the app</a></li>
+            <li><a href="#" class="hover:text-white">Tentang Sekolahskill</a></li>
+            <li><a href="#" class="hover:text-white">Kontak kami</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Col 2 -->
+        <div class="space-y-3 text-sm">
+          <h4 class="font-medium text-slate-200">Perusahaan</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li><a href="#" class="hover:text-white">Blog</a></li>
+            <li><a href="#" class="hover:text-white">Kontak CS</a></li>
+            <li><a href="#" class="hover:text-white">Affiliate</a></li>
+            <li><a href="#" class="hover:text-white">Investor</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Col 3 -->
+        <div class="space-y-3 text-sm">
+          <h4 class="font-medium text-slate-200">Ketentuan</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li><a href="#" class="hover:text-white">Terms</a></li>
+            <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+            <li><a href="#" class="hover:text-white">Cookie Settings</a></li>
+            <li><a href="#" class="hover:text-white">Sitemap</a></li>
+            <li><a href="#" class="hover:text-white">Accessibility Statement</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="border-t border-slate-800 pt-8 text-center text-slate-400 text-xs">
+        Copyright © 2023 | Powered by Pusat Belajar Skill
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

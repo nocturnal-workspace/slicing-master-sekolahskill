@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kurikulum - Kelas Nahwu Dasar Level 1 | Pusat Belajar Skill</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <!-- Logo & Searchbar -->
+      <div class="flex items-center gap-6 flex-1 max-w-xl">
+        <a href="page-1.html" class="flex items-center gap-2 group shrink-0">
+          <div class="bg-[#2666CF] text-white px-3 py-1.5 rounded-xl text-lg font-bold shadow-md shadow-blue-500/20 group-hover:bg-blue-700 transition-colors">
+            PBS
+          </div>
+          <span class="hidden sm:inline-block text-xl font-bold tracking-tight text-slate-900">
+            PusatBelajar<span class="text-[#2666CF]">Skill</span>
+          </span>
+        </a>
+
+        <!-- Searchbar -->
+        <div class="relative hidden md:block w-full max-w-xs">
+          <input type="text" placeholder="Cari disini..."
+            class="w-full pl-10 pr-4 py-2 border border-slate-300 rounded-full text-sm focus:outline-none focus:border-[#2666CF] focus:ring-2 focus:ring-blue-100 transition-all bg-slate-50 focus:bg-white">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden lg:flex items-center gap-8 font-medium text-slate-600 text-sm">
+        <a href="page-1.html#kelas" class="text-[#2666CF] font-semibold">Kelas</a>
+        <a href="page-1.html#mitra" class="hover:text-[#2666CF] transition-colors">Mitra</a>
+        <a href="page-1.html#loker" class="hover:text-[#2666CF] transition-colors">Loker</a>
+        <a href="page-1.html#artikel" class="hover:text-[#2666CF] transition-colors">Artikel</a>
+      </nav>
+
+      <!-- Auth Action Buttons & Mobile Menu Toggle -->
+      <div class="flex items-center gap-3">
+        <a href="#login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:text-[#2666CF] transition-colors hidden sm:inline-block">Login</a>
+        <a href="#register" class="px-5 py-2.5 text-sm font-semibold text-white bg-[#2666CF] hover:bg-blue-700 rounded-xl transition-all shadow-sm hover:shadow-md hover:shadow-blue-500/20">Register</a>
+        
+        <!-- Mobile Toggle Button -->
+        <button id="menu-toggle" type="button" class="lg:hidden p-2 text-slate-600 hover:text-slate-900 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 bg-white px-4 pt-3 pb-6 space-y-3">
+      <!-- Mobile Searchbar -->
+      <div class="relative md:hidden mb-4">
+        <input type="text" placeholder="Cari disini..."
+          class="w-full pl-10 pr-4 py-2 border border-slate-300 rounded-full text-sm focus:outline-none focus:border-[#2666CF]">
+        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+        </svg>
+      </div>
+      <a href="page-1.html#kelas" class="block py-2 text-[#2666CF] font-medium">Kelas</a>
+      <a href="page-1.html#mitra" class="block py-2 text-slate-600 hover:text-[#2666CF] font-medium">Mitra</a>
+      <a href="page-1.html#loker" class="block py-2 text-slate-600 hover:text-[#2666CF] font-medium">Loker</a>
+      <a href="page-1.html#artikel" class="block py-2 text-slate-600 hover:text-[#2666CF] font-medium">Artikel</a>
+      <div class="pt-2 border-t border-slate-100 flex items-center gap-3">
+        <a href="#login" class="w-full py-2.5 text-center text-sm font-medium text-slate-700 border border-slate-200 rounded-xl">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO / COURSE HEADER ================= -->
+  <section class="bg-white border-b border-slate-200/60 pt-8 pb-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3">
+      <!-- Category Badge -->
+      <div>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-sm font-semibold bg-blue-50 text-[#2666CF]">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          </svg>
+          Bahasa Arab
+        </span>
+      </div>
+
+      <!-- Title -->
+      <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 leading-snug lg:leading-tight max-w-4xl">
+        Kelas Nahwu Dasar Level 1 (Kitab Muyassar fii Ilmin Nahwi Ibnu Azka Press Jilid 1)
+      </h1>
+    </div>
+
+    <!-- Tab Navigation -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+      <div class="flex items-center gap-8 border-b border-slate-200 overflow-x-auto no-scrollbar">
+        <a href="page-2.html" class="tab-link pb-3 text-base sm:text-lg font-semibold text-slate-500 hover:text-slate-800 border-b-4 border-transparent hover:border-slate-300 transition-all whitespace-nowrap">
+          Deskripsi
+        </a>
+        <a href="page-3.html" class="tab-link pb-3 text-base sm:text-lg font-semibold text-slate-500 hover:text-slate-800 border-b-4 border-transparent hover:border-slate-300 transition-all whitespace-nowrap">
+          Guru
+        </a>
+        <a href="page-4.html" class="tab-link pb-3 text-base sm:text-lg font-semibold text-slate-900 border-b-4 border-slate-900 whitespace-nowrap active">
+          Kurikulum
+        </a>
+        <a href="page-2.html#ulasan" class="tab-link pb-3 text-base sm:text-lg font-semibold text-slate-500 hover:text-slate-800 border-b-4 border-transparent hover:border-slate-300 transition-all whitespace-nowrap">
+          Ulasan
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAIN CONTENT & SIDEBAR ================= -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 flex-1 w-full">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+      <!-- LEFT CONTENT COLUMN (8 Cols - Accordion Kurikulum) -->
+      <div class="lg:col-span-8 space-y-8">
+
+        <section class="bg-white rounded-2xl p-6 sm:p-8 lg:p-10 shadow-sm border border-slate-200/70">
+          
+          <div class="flex items-center justify-between mb-6">
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">
+              Kurikulum Pelajaran
+            </h2>
+            <span class="text-xs sm:text-sm font-medium text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">
+              8 Modul Pelajaran
+            </span>
+          </div>
+
+          <!-- Accordion List Container -->
+          <div class="border border-slate-200 rounded-2xl divide-y divide-slate-200 overflow-hidden shadow-sm">
+
+            <!-- Module 1: Muqoddimah -->
+            <details class="group bg-slate-100/70 hover:bg-slate-100 transition-colors">
+              <summary class="flex items-center justify-between px-5 sm:px-6 py-4 cursor-pointer select-none font-semibold text-slate-900 text-base sm:text-lg">
+                <span class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-blue-100 text-[#2666CF] text-xs font-bold flex items-center justify-center">1</span>
+                  Muqoddimah
+                </span>
+                <svg class="w-5 h-5 text-slate-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-6 py-4 bg-white text-slate-600 text-sm border-t border-slate-200 space-y-2">
+                <p class="flex items-center justify-between">
+                  <span>• Pengantar Ilmu Nahwu & Pentingnya Bahasa Arab</span>
+                  <span class="text-slate-400 text-xs">15 Menit</span>
+                </p>
+                <p class="flex items-center justify-between">
+                  <span>• Pengenalan Kitab Muyassar</span>
+                  <span class="text-slate-400 text-xs">20 Menit</span>
+                </p>
+              </div>
+            </details>
+
+            <!-- Module 2: Materi Pelajaran 1-4 -->
+            <details class="group bg-slate-100/70 hover:bg-slate-100 transition-colors">
+              <summary class="flex items-center justify-between px-5 sm:px-6 py-4 cursor-pointer select-none font-semibold text-slate-900 text-base sm:text-lg">
+                <span class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-blue-100 text-[#2666CF] text-xs font-bold flex items-center justify-center">2</span>
+                  Materi Pelajaran 1-4
+                </span>
+                <svg class="w-5 h-5 text-slate-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-6 py-4 bg-white text-slate-600 text-sm border-t border-slate-200 space-y-2">
+                <p class="flex items-center justify-between">
+                  <span>• Pembagian Kalimah (Isim, Fi'il, Huruf)</span>
+                  <span class="text-slate-400 text-xs">45 Menit</span>
+                </p>
+                <p class="flex items-center justify-between">
+                  <span>• Tanda-tanda Isim dan Fi'il</span>
+                  <span class="text-slate-400 text-xs">50 Menit</span>
+                </p>
+              </div>
+            </details>
+
+            <!-- Module 3: Kunci Jawaban Tugas Halaman 10 -->
+            <details class="group bg-slate-100/70 hover:bg-slate-100 transition-colors">
+              <summary class="flex items-center justify-between px-5 sm:px-6 py-4 cursor-pointer select-none font-semibold text-slate-900 text-base sm:text-lg">
+                <span class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-600 text-xs font-bold flex items-center justify-center">3</span>
+                  Kunci Jawaban Tugas Halaman 10
+                </span>
+                <svg class="w-5 h-5 text-slate-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-6 py-4 bg-white text-slate-600 text-sm border-t border-slate-200">
+                <p class="flex items-center justify-between">
+                  <span>• Pembahasan Soal Latihan & Evaluasi Halaman 10</span>
+                  <span class="text-slate-400 text-xs">30 Menit</span>
+                </p>
+              </div>
+            </details>
+
+            <!-- Module 4: Materi Pelajaran 5-8 -->
+            <details class="group bg-slate-100/70 hover:bg-slate-100 transition-colors">
+              <summary class="flex items-center justify-between px-5 sm:px-6 py-4 cursor-pointer select-none font-semibold text-slate-900 text-base sm:text-lg">
+                <span class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-blue-100 text-[#2666CF] text-xs font-bold flex items-center justify-center">4</span>
+                  Materi Pelajaran 5-8
+                </span>
+                <svg class="w-5 h-5 text-slate-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-6 py-4 bg-white text-slate-600 text-sm border-t border-slate-200 space-y-2">
+                <p class="flex items-center justify-between">
+                  <span>• Jumlah Mufidah (Mubtada & Khabar)</span>
+                  <span class="text-slate-400 text-xs">60 Menit</span>
+                </p>
+              </div>
+            </details>
+
+            <!-- Module 5: Kunci Jawaban Tugas Halaman 19-20 -->
+            <details class="group bg-slate-100/70 hover:bg-slate-100 transition-colors">
+              <summary class="flex items-center justify-between px-5 sm:px-6 py-4 cursor-pointer select-none font-semibold text-slate-900 text-base sm:text-lg">
+                <span class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-600 text-xs font-bold flex items-center justify-center">5</span>
+                  Kunci Jawaban Tugas Halaman 19-20
+                </span>
+                <svg class="w-5 h-5 text-slate-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-6 py-4 bg-white text-slate-600 text-sm border-t border-slate-200">
+                <p class="flex items-center justify-between">
+                  <span>• Pembahasan Soal Latihan & Evaluasi Halaman 19-20</span>
+                  <span class="text-slate-400 text-xs">35 Menit</span>
+                </p>
+              </div>
+            </details>
+
+            <!-- Module 6: Materi Pelajaran 9-12 -->
+            <details class="group bg-slate-100/70 hover:bg-slate-100 transition-colors">
+              <summary class="flex items-center justify-between px-5 sm:px-6 py-4 cursor-pointer select-none font-semibold text-slate-900 text-base sm:text-lg">
+                <span class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-blue-100 text-[#2666CF] text-xs font-bold flex items-center justify-center">6</span>
+                  Materi Pelajaran 9-12
+                </span>
+                <svg class="w-5 h-5 text-slate-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-6 py-4 bg-white text-slate-600 text-sm border-t border-slate-200 space-y-2">
+                <p class="flex items-center justify-between">
+                  <span>• Fi'il Fa'il dan Maf'ul Bih</span>
+                  <span class="text-slate-400 text-xs">55 Menit</span>
+                </p>
+              </div>
+            </details>
+
+            <!-- Module 7: Materi Pelajaran 13-16 -->
+            <details class="group bg-slate-100/70 hover:bg-slate-100 transition-colors">
+              <summary class="flex items-center justify-between px-5 sm:px-6 py-4 cursor-pointer select-none font-semibold text-slate-900 text-base sm:text-lg">
+                <span class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-blue-100 text-[#2666CF] text-xs font-bold flex items-center justify-center">7</span>
+                  Materi Pelajaran 13-16
+                </span>
+                <svg class="w-5 h-5 text-slate-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-6 py-4 bg-white text-slate-600 text-sm border-t border-slate-200 space-y-2">
+                <p class="flex items-center justify-between">
+                  <span>• Na'at Man'ut dan Mudhaf Mudhaf Ilaihi</span>
+                  <span class="text-slate-400 text-xs">50 Menit</span>
+                </p>
+              </div>
+            </details>
+
+            <!-- Module 8: Ujian Akhir -->
+            <details class="group bg-slate-100/70 hover:bg-slate-100 transition-colors">
+              <summary class="flex items-center justify-between px-5 sm:px-6 py-4 cursor-pointer select-none font-semibold text-slate-900 text-base sm:text-lg">
+                <span class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 text-xs font-bold flex items-center justify-center">8</span>
+                  Ujian Akhir
+                </span>
+                <svg class="w-5 h-5 text-slate-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-6 py-4 bg-white text-slate-600 text-sm border-t border-slate-200">
+                <p class="flex items-center justify-between">
+                  <span>• Evaluation Quiz & Sertifikat kelulusan</span>
+                  <span class="text-slate-400 text-xs">60 Menit</span>
+                </p>
+              </div>
+            </details>
+
+          </div>
+
+        </section>
+
+      </div>
+
+      <!-- RIGHT SIDEBAR (4 Cols - Sticky Card) -->
+      <div class="lg:col-span-4 lg:sticky lg:top-24 space-y-6">
+        
+        <div class="bg-white rounded-3xl p-6 shadow-xl shadow-slate-200/50 border border-slate-200 overflow-hidden">
+          
+          <!-- Banner Preview Image / Placeholder -->
+          <div class="relative w-full aspect-video rounded-2xl bg-gradient-to-br from-blue-100 via-slate-100 to-blue-200 mb-6 flex items-center justify-center overflow-hidden border border-slate-200/80 group cursor-pointer">
+            <div class="absolute inset-0 bg-slate-900/10 group-hover:bg-slate-900/20 transition-colors"></div>
+            <div class="w-14 h-14 rounded-full bg-white/90 text-[#2666CF] flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+              <svg class="w-7 h-7 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <span class="absolute bottom-3 left-3 bg-black/60 text-white text-xs font-medium px-2.5 py-1 rounded-md backdrop-blur-sm">
+              Preview Kelas
+            </span>
+          </div>
+
+          <!-- Price Section -->
+          <div class="mb-6">
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Harga Investasi</span>
+            <div class="text-3xl font-extrabold text-slate-900 mt-1">
+              Rp55.000
+            </div>
+          </div>
+
+          <!-- Primary CTA Button -->
+          <a href="#buy" class="block w-full py-3.5 px-6 bg-[#2666CF] hover:bg-blue-700 text-white font-semibold text-center rounded-xl transition-all shadow-md shadow-blue-500/25 hover:shadow-lg hover:shadow-blue-500/35 mb-6">
+            Beli Kelas
+          </a>
+
+          <!-- Details List -->
+          <div class="space-y-4 pt-2 pb-6 border-t border-b border-slate-100 text-sm">
+            
+            <!-- Item 1: Students -->
+            <div class="flex items-center gap-3.5 text-slate-700">
+              <div class="w-9 h-9 rounded-lg bg-blue-50 text-[#2666CF] flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                </svg>
+              </div>
+              <span class="font-medium">2 Total Terdaftar</span>
+            </div>
+
+            <!-- Item 2: Duration -->
+            <div class="flex items-center gap-3.5 text-slate-700">
+              <div class="w-9 h-9 rounded-lg bg-blue-50 text-[#2666CF] flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <span class="font-medium"><strong class="font-semibold text-slate-900">07 Jam 10 Menit</strong> Durasi</span>
+            </div>
+
+            <!-- Item 3: Last Updated -->
+            <div class="flex items-center gap-3.5 text-slate-700">
+              <div class="w-9 h-9 rounded-lg bg-blue-50 text-[#2666CF] flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                </svg>
+              </div>
+              <span class="font-medium">Juli 27, 2022 Last Updated</span>
+            </div>
+
+            <!-- Item 4: Certificate -->
+            <div class="flex items-center gap-3.5 text-slate-700">
+              <div class="w-9 h-9 rounded-lg bg-blue-50 text-[#2666CF] flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                </svg>
+              </div>
+              <span class="font-medium">Certificate of completion</span>
+            </div>
+
+          </div>
+
+          <!-- Divider "Atau" -->
+          <div class="relative my-6 text-center">
+            <div class="absolute inset-0 flex items-center">
+              <div class="w-full border-t border-slate-200"></div>
+            </div>
+            <span class="relative bg-white px-4 text-xs font-semibold text-slate-400 uppercase tracking-wider">
+              Atau
+            </span>
+          </div>
+
+          <!-- Alternative Buttons -->
+          <div class="space-y-3">
+            <a href="#train-house" class="block w-full py-3 px-4 text-center font-medium text-slate-700 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl transition-colors">
+              In Train House
+            </a>
+            <a href="#zoom" class="block w-full py-3 px-4 text-center font-medium text-slate-700 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl transition-colors">
+              Zoom
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-[#1C1D1F] text-white pt-16 pb-12 border-t border-slate-800 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-12">
+
+        <!-- Brand & Address Column -->
+        <div class="lg:col-span-2 space-y-4">
+          <a href="page-1.html" class="inline-flex items-center gap-2">
+            <div class="bg-[#2666CF] text-white px-3 py-1 rounded-xl text-lg font-bold">
+              PBS
+            </div>
+            <span class="text-xl font-bold tracking-tight text-white">
+              PusatBelajar<span class="text-[#2666CF]">Skill</span>
+            </span>
+          </a>
+
+          <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+            Wirokerten, Kec. Banguntapan, Kab. Bantul, Daerah Istimewa Yogyakarta (55184)
+          </p>
+
+          <!-- Social Icons -->
+          <div class="flex items-center gap-3 pt-2">
+            <a href="mailto:info@sekolahskill.id" aria-label="Email" class="w-10 h-10 bg-[#2666CF] hover:bg-blue-600 rounded-full flex items-center justify-center text-white transition-colors shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/" aria-label="WhatsApp" class="w-10 h-10 bg-[#2666CF] hover:bg-blue-600 rounded-full flex items-center justify-center text-white transition-colors shadow-sm">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+              </svg>
+            </a>
+            <a href="https://instagram.com" aria-label="Instagram" class="w-10 h-10 bg-[#2666CF] hover:bg-blue-600 rounded-full flex items-center justify-center text-white transition-colors shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke-width="2"/>
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" stroke-width="2"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-width="2"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links Column 1 -->
+        <div class="space-y-3 text-sm">
+          <h4 class="font-semibold text-slate-100 tracking-wide">Sekolahskill</h4>
+          <ul class="space-y-2.5 text-slate-400">
+            <li><a href="#" class="hover:text-white transition-colors">Guru Sekolahskill</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Get the app</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Tentang Sekolahskill</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Kontak kami</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Column 2 -->
+        <div class="space-y-3 text-sm">
+          <h4 class="font-semibold text-slate-100 tracking-wide">Perusahaan</h4>
+          <ul class="space-y-2.5 text-slate-400">
+            <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Kontak CS</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Affiliate</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Investor</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Column 3 -->
+        <div class="space-y-3 text-sm">
+          <h4 class="font-semibold text-slate-100 tracking-wide">Ketentuan</h4>
+          <ul class="space-y-2.5 text-slate-400">
+            <li><a href="#" class="hover:text-white transition-colors">Terms</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Cookie Settings</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Sitemap</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Accessibility Statement</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright Footer -->
+      <div class="border-t border-slate-800/80 pt-8 text-center text-slate-400 text-xs sm:text-sm">
+        Copyright © 2023 | Powered by Pusat Belajar Skill
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Simple Mobile Menu Toggle Script -->
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body>
+</html>
